@@ -1,0 +1,35 @@
+/* External styling */
+
+body{
+    background-color: gold;
+    color: darkmagenta;
+
+}
+
+/* internal styling */
+
+h1{
+    color: darkblue;
+}
+
+h2{
+    color: mediumblue;
+}
+strong{
+    color: navy;
+}
+i{
+    color: blue;
+}
+ul{
+    color: mediumblue;
+}li{
+    color: darkblue;
+}ol{
+    color: blue;
+}
+
+
+
+    
+
